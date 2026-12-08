@@ -1,0 +1,137 @@
+%-------------------------
+% Resume in Latex - Luis Alarcon (NTX Embedded - AI Tools Intern)
+%-------------------------
+\documentclass[letterpaper,11pt]{article}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+\pdfgentounicode=1
+\newcommand{\resumeItem}[1]{\item\small{{#1 \vspace{-2pt}}}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Luis Alarcon} \\ \vspace{1pt}
+    \small 936-828-9969 $|$ \href{mailto:alarconMandujanoLuis@gmail.com}{\underline{alarconMandujanoLuis@gmail.com}} $|$
+    \href{https://www.linkedin.com/in/luis-alberto-alarcon-mandujano-68316b359}{\underline{linkedin}} $|$
+    \href{https://luis-alarcon.vercel.app/}{\underline{portfolio}}
+\end{center}
+
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Texas at Dallas}{Dallas, TX}
+      {Bachelor of Science in Software Engineering}{Expected Dec 2027}
+    % TODO: confirm and add accounting/business coursework here (e.g. ACCT 2301/2302), or delete this comment
+  \resumeSubHeadingListEnd
+
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Fujitsu $|$ 1Finity}{Jun 2026 -- Aug 2026}
+      {AI Workflow Automation Intern}{}
+      \resumeItemListStart
+        \resumeItem{Cut weekly Sales \& Marketing report compilation from \textbf{3 hours to seconds} by designing a \textbf{Power Automate} pipeline that turns scattered regional updates and emailed documents into a structured, searchable dataset.}
+        \resumeItem{Designed a normalized \textbf{SharePoint} data model with a status-based approval workflow, improving data quality and giving management a single, auditable source of truth for reporting.}
+        \resumeItem{Built a canvas \textbf{Power App} embedded in SharePoint where teams upload reports, track processing status, and approve updates.}
+        \resumeItem{Designed a nightly \textbf{Salesforce} data sync using \textbf{DAX} queries against a \textbf{Power BI} semantic model, with safeguards that prevented data loss and duplicate records.}
+        \resumeItem{Ran discovery sessions with executive leadership and sales operations, partnered with a finance lead on win/loss analytics, and wrote the PRD, implementation guides, and an analyst user guide to drive adoption.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Radio UTD}{Aug 2026 -- Present}
+      {Systems Administrator}{}
+      \resumeItemListStart
+        \resumeItem{Built a \textbf{Power BI} dashboard from the usage tracker's pipeline data, matching daily traffic against the Vercel Hobby plan limits to give management evidence the station can drop its \textbf{\$20/month} Pro plan.}
+        \resumeItem{Built a \textbf{CDN caching layer} after uncached traffic hit \textbf{280\%} of the free-tier limit and took the site offline, cutting projected bandwidth by \textbf{95\%}.}
+        \resumeItem{Reduced database queries per request from \textbf{52 to 3} on the live now-playing API by batching song lookups.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Xtensible Solutions}{Apr 2024 -- Aug 2024}
+      {Solutions Engineer Intern}{}
+      \resumeItemListStart
+        \resumeItem{Developed \textbf{Python automation scripts} to manage cloud instance creation, snapshot retrieval, and GitHub integration, reducing manual deployment overhead.}
+        \resumeItem{Ran automated API regression testing and reported defects to engineering leadership, tightening the QA feedback loop.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Indigo Magazine}{Dec 2023 -- Present}
+      {Web Development Lead \& Creative Director}{}
+      \resumeItemListStart
+        \resumeItem{Built an article submission pipeline that publishes writers' work to the website, letting non-technical editorial staff publish without a developer.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+\section{Projects}
+  \resumeSubHeadingListStart
+
+    \resumeProjectHeading
+      {\textbf{Obsidian Automated Expense Tracker} $|$ \emph{Power Automate, Obsidian, JavaScript, JSON}}{2026}
+      \resumeItemListStart
+        \resumeItem{Engineered an event-driven pipeline using \textbf{Power Automate} that parses incoming email receipts into structured JSON and builds weekly budget summaries and spending analytics.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{AI Syllabus Task \& Schedule Automator} $|$ \emph{Google Gemini API, Google Apps Script}}{2026}
+      \resumeItemListStart
+        \resumeItem{Used the \textbf{Gemini API} to parse unstructured syllabi into structured deadline data, then synced it to Google Calendar and Tasks with \textbf{Apps Script}.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+\section{Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Data \& Reporting:} Power BI (DAX), SQL, SharePoint, Data Modeling, Python \\
+     \textbf{Automation \& AI:} Power Automate, Power Apps, Copilot Studio, Gemini API, AI Agents \\
+     \textbf{Tools \& Languages:} JavaScript, Git, AWS, Docker $|$ English, Spanish
+    }}
+ \end{itemize}
+
+\end{document}

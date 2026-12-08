@@ -1,0 +1,133 @@
+%-------------------------
+% Resume in Latex - Luis Alarcon (T-Mobile Nonproduction Environment Support Intern)
+%-------------------------
+\documentclass[letterpaper,11pt]{article}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+\pdfgentounicode=1
+\newcommand{\resumeItem}[1]{\item\small{{#1 \vspace{-2pt}}}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Luis Alarcon} \\ \vspace{1pt}
+    \small 936-828-9969 $|$ \href{mailto:alarconMandujanoLuis@gmail.com}{\underline{alarconMandujanoLuis@gmail.com}} $|$
+    \href{https://www.linkedin.com/in/luis-alberto-alarcon-mandujano-68316b359}{\underline{linkedin}} $|$
+    \href{https://github.com/luisAlar}{\underline{github}} $|$
+    \href{https://luis-alarcon.vercel.app/}{\underline{portfolio}}
+\end{center}
+
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Texas at Dallas}{Dallas, TX}
+      {Bachelor of Science in Software Engineering}{Expected Dec 2027}
+  \resumeSubHeadingListEnd
+
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Radio UTD}{Aug 2026 -- Present}
+      {Systems Administrator}{}
+      \resumeItemListStart
+        \resumeItem{Diagnosed a production outage at \textbf{280\%} of \textbf{Vercel} limits; analyzed traffic metrics to ship \textbf{CDN caching}, response caps, and batched \textbf{MongoDB} queries (\textbf{52 to 3}), cutting bandwidth \textbf{95\%} and logging root cause in a \textbf{change log}.}
+        \resumeItem{Built a \textbf{Node.js} billing-API usage monitor and \textbf{Power BI} dashboard paired with a written \textbf{readiness plan} (thresholds and verification checklist), giving leadership criteria to drop a \textbf{\$20/month} Pro plan.}
+        \resumeItem{Flagged security risks found during investigation (database credentials in Git history, passwords in URL parameters) and lead migration planning off a legacy \textbf{Snowflake} catalog.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Orbital Mentorship}{Nov 2024 -- Jun 2026}
+      {DevOps Lead}{}
+      \resumeItemListStart
+        \resumeItem{Engineered a \textbf{Docker-based} deployment and onboarding setup driven by \textbf{Bash} and \textbf{Python} automation scripts, standardizing developer environments and cutting setup time by \textbf{50\%} while eliminating dependency errors.}
+        \resumeItem{Built an in-house \textbf{API observability and monitoring tool} to trace network bottlenecks and track performance continuously, reducing per-page network requests from \textbf{20 to 1--2}.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Xtensible Solutions}{Apr 2024 -- Aug 2024}
+      {Solutions Engineer Intern}{}
+      \resumeItemListStart
+        \resumeItem{Developed \textbf{Python} automation scripts for \textbf{AWS} cloud instance provisioning, snapshot retrieval, and \textbf{GitHub} integration, significantly reducing manual deployment overhead.}
+        \resumeItem{Integrated automated functional and regression \textbf{REST API} testing (\textbf{Postman}) into the deployment workflow, catching web service defects before production and accelerating QA feedback loops.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Fujitsu $|$ 1Finity}{Jun 2026 -- Aug 2026}
+      {AI Workflow Automation Intern}{}
+      \resumeItemListStart
+        \resumeItem{Supported global sales operations for \textbf{Tier-1 telecom accounts} by cutting weekly reporting from \textbf{3 hours to seconds} via \textbf{Power Automate} and \textbf{SharePoint}, and ran a \textbf{6-case test plan} verifying sync safeguards.}
+        \resumeItem{Authored the system architecture overview, step-by-step \textbf{implementation guides}, and an analyst user guide to document operational workflows and drive team adoption.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {BigForest LLC}{Oct 2026 -- Nov 2026}
+      {Web Developer}{}
+      \resumeItemListStart
+        \resumeItem{Configured \textbf{automated GitHub CI/CD deploys} and built a unit-tested, validated lead-capture form with spam filtering for a bilingual site rebuilt in one month with \textbf{Claude Code}, delivering a plain-language guide.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Indigo Magazine}{Dec 2023 -- Present}
+      {Web Development Lead \& Creative Director}{}
+      \resumeItemListStart
+        \resumeItem{Architected an automated \textbf{Box}-to-\textbf{Cloudflare CDN} media pipeline and self-service publishing workflow, removing developer bottlenecks and accelerating asset delivery.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+\section{Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages:} Python, Bash, Java, JavaScript, TypeScript, SQL \\
+     \textbf{Cloud \& DevOps:} Linux, Docker, AWS, Azure, Snowflake, Git, GitHub, CI/CD, Cloudflare CDN, Vercel \\
+     \textbf{Monitoring \& APIs:} API Observability, Postman, API Testing, Unit Testing, Power BI, REST APIs, Node.js, MongoDB \\
+     \textbf{Ops \& Docs:} Root-Cause Analysis, Change Logs, Readiness Plans, QA Test Plans, Power Automate $|$ English, Spanish
+    }}
+ \end{itemize}
+
+\end{document}

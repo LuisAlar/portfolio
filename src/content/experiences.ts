@@ -6,11 +6,81 @@ import orbitalLogo from "../assets/orbitalLogo.jpg";
 import xtensibleLogo from "../assets/Xtensible_logo.png";
 import indigoLogo from "../assets/indigologoblack.png";
 import luzifer808 from "../assets/luzifer-808.svg";
+import bigForestLogo from "../assets/bigforest-logo.svg";
 
 // Migrated from the yourOwn Postgres DB (session a2b428b1…), one variant per experience.
 // Alternate variants not used: Indigo "Product Focus", Orbital "Leadership Focus" — see docs/CONTEXT.md.
 // Fujitsu, Radio UTD, Orbital, Xtensible, Indigo and both 2026 projects refreshed from the Oct 2026 resume.
 export const experiences: Experience[] = [
+  {
+    id: "big-forest-llc",
+    type: "WORK",
+    title: "Bilingual Site Rebuild & Migration",
+    organization: "Big Forest LLC",
+    logo: bigForestLogo,
+    roleTitle: "Web Developer",
+    startDate: "2026-10",
+    isCurrent: true,
+    summaryShort:
+      "Rebuilt a contractor's drag-and-drop site as a prerendered bilingual React app and migrated hosting without touching their email.",
+    subtitle: "Moving a residential builder from a closed site builder to static code",
+    demo: { label: "Visit the live site", url: "https://bigforestllc.com" },
+    summaryLong:
+      "Big Forest LLC is a residential builder and general contractor serving Tomball, The Woodlands, and Greater Houston. Their previous site was locked inside an IONOS drag-and-drop builder with generic copy, English-only pages, and limited search visibility. Working directly with the owner, I rebuilt it as a statically prerendered English/Spanish React app and migrated hosting to IONOS Deploy Now with GitHub Actions without disrupting their domain or business email.",
+    impactBullets: [
+      "Prerendered 16 bilingual (English/Spanish) pages into static HTML with localized URLs, hreflang tags, sitemap.xml, and per-page metadata.",
+      "Cut services navigation from three clicks deep to a single tabbed page backed by a data-driven catalog and three custom-home showcases.",
+      "Migrated hosting from a closed IONOS MyWebsite plan to IONOS Deploy Now with GitHub Actions CI/CD while keeping domain and MX email records uninterrupted.",
+      "Replaced a custom Express backend with a schema-validated, honeypot-protected Web3Forms pipeline, eliminating server maintenance.",
+    ],
+    techStack: ["React 19", "React Router 7", "Vite", "IONOS Deploy Now", "GitHub Actions", "Web3Forms", "SEO"],
+    story: [
+      {
+        paragraphs: [
+          "Big Forest LLC operates across two distinct lines of work: custom luxury homes under Building, and kitchen, bathroom, and roofing work under General Contracting. Their old site lived on IONOS MyWebsite, which made it hard to separate those two divisions, support Spanish-speaking clients in Greater Houston, or control how pages showed up in search results.",
+        ],
+      },
+      {
+        heading: "Building a bilingual catalog",
+        paragraphs: [
+          "I rebuilt the site with React 19, React Router 7, and Vite, configured to prerender all 16 English and Spanish pages into static HTML at build time—English at the root and Spanish under /es with translated URL slugs and hreflang links. Search engines get full page content without running JavaScript, and pages load like static files.",
+          "Instead of wiring up separate pages by hand, I built a single bilingual services catalog. Adding one record generates its homepage card, its tab on the services page, its localized detail routes, and its option in the estimate form. For the Building division, I built property showcases with image galleries for three custom estates in Tomball where dropping photos into a folder adds them automatically on the next build. Through iterative design reviews with the owner, we also cut the services path from three clicks deep down to one tabbed page leading straight to the contact form.",
+        ],
+      },
+      {
+        heading: "Dropping the server",
+        paragraphs: [
+          "The initial prototype used a Node.js and Express backend to process contact form inquiries. Before launch, I weighed running a VPS against static hosting and retired the server completely. The form now validates leads against a shared schema with unit tests, filters spam with a honeypot field, and posts directly to Web3Forms so inquiries arrive in the owner's inbox with reply-to set and zero server upkeep.",
+        ],
+      },
+      {
+        heading: "Migrating without breaking email",
+        paragraphs: [
+          "Leaving IONOS MyWebsite carried a real operational risk: bundled business mailboxes in IONOS are tied to the website contract, so canceling the old plan blindly can wipe the client's inbox. I set up IONOS Deploy Now with a GitHub Actions pipeline to build and publish only the static output, added Apache .htaccess rules for clean URLs and 404 fallback, and verified the domain and MX records stayed intact through the cutover.",
+        ],
+      },
+    ],
+    expandables: [
+      {
+        heading: "Search visibility & follow-ups",
+        items: [
+          {
+            title: "Bilingual SEO foundation",
+            body: "Researched local keywords across The Woodlands, Tomball, Spring, Conroe, and Magnolia, wrote unique titles and meta descriptions for every English and Spanish page, and generated sitemap.xml and robots.txt at build time.",
+          },
+          {
+            title: "Google Search Console handoff",
+            body: "Wrote a Google Search Console setup guide covering domain verification via IONOS TXT records, sitemap submission, and requesting re-indexing to replace Google's stale cached snippets from the old builder.",
+          },
+          {
+            title: "Post-launch iterations",
+            body: "Shipped follow-up updates directly from client feedback, including a single-line mobile nav with swipeable highlight cards, revised About Us copy, and renaming the remodeling division to General Contracting across the UI and search metadata.",
+          },
+        ],
+        tags: ["Google Search Console", "XML Sitemap", "hreflang", "Apache .htaccess"],
+      },
+    ],
+  },
   {
     id: "radio-utd",
     type: "WORK",

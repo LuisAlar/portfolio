@@ -1,0 +1,135 @@
+%-------------------------
+% Resume in Latex - Luis Alarcon (Vibrantz Technologies - AI Intern)
+%-------------------------
+\documentclass[letterpaper,11pt]{article}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+\pdfgentounicode=1
+\newcommand{\resumeItem}[1]{\item\small{{#1 \vspace{-2pt}}}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Luis Alarcon} \\ \vspace{1pt}
+    \small 936-828-9969 $|$ \href{mailto:alarconMandujanoLuis@gmail.com}{\underline{alarconMandujanoLuis@gmail.com}} $|$
+    \href{https://www.linkedin.com/in/luis-alberto-alarcon-mandujano-68316b359}{\underline{linkedin}} $|$
+    \href{https://github.com/luisAlar}{\underline{github}} $|$
+    \href{https://luis-alarcon.vercel.app/}{\underline{portfolio}}
+\end{center}
+
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Texas at Dallas}{Dallas, TX}
+      {Bachelor of Science in Software Engineering}{Expected Dec 2027}
+  \resumeSubHeadingListEnd
+
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Fujitsu $|$ 1Finity}{Jun 2026 -- Aug 2026}
+      {AI Workflow Automation Intern}{}
+      \resumeItemListStart
+        \resumeItem{Cut weekly Sales \& Marketing reporting from \textbf{3 hours to seconds} with a \textbf{Power Automate} and \textbf{SharePoint} pipeline and a \textbf{Copilot Studio} agent using system prompts and strict \textbf{JSON} extraction.}
+        \resumeItem{Built a \textbf{Power App} with a status-based \textbf{human approval workflow} and ran a \textbf{6-case test plan} for a nightly \textbf{Salesforce} sync verifying guardrails against overwrites and data wipes.}
+        \resumeItem{Helped the Knowledge Creation team implement an \textbf{AI document auditing agent} via \textbf{Power Automate} that checks files against policy rules and outputs \textbf{Word} reports and \textbf{Excel} error logs.}
+        \resumeItem{Led discovery with \textbf{executive leadership} and non-technical sales teams, authoring the \textbf{PRD}, system overview, \textbf{implementation guides}, and an \textbf{analyst user guide} to drive adoption.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {BigForest LLC}{Oct 2026 -- Nov 2026}
+      {Web Developer}{Houston, TX}
+      \resumeItemListStart
+        \resumeItem{Partnered directly with a non-technical owner to rebuild a bilingual (English/Spanish) \textbf{React} and \textbf{Vite} site in one month using \textbf{Claude Code}, writing a \textbf{plain-language} visibility plan for the business.}
+        \resumeItem{Set up \textbf{automated GitHub-to-hosting deploys} and a unit-tested, validated lead-capture form with spam filtering that delivers inquiries straight to the owner's inbox with zero backend maintenance.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Indigo Magazine}{Dec 2023 -- Present}
+      {Web Development Lead \& Creative Director}{}
+      \resumeItemListStart
+        \resumeItem{Built an \textbf{agentic development harness} with custom skills, guardrails, and \textbf{GitHub pull-request} review governance so non-technical contributors across \textbf{10+ web projects} ship safely with \textbf{AI coding agents}.}
+        \resumeItem{Automated media delivery from \textbf{Box} to \textbf{Cloudflare CDN} and built a self-service article submission pipeline, removing developer bottlenecks so editorial staff publish independently.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Radio UTD}{Aug 2026 -- Present}
+      {Systems Administrator}{}
+      \resumeItemListStart
+        \resumeItem{Resolved a production outage at \textbf{280\%} of hosting limits using \textbf{CDN caching}, response caps, and batched \textbf{MongoDB} queries (\textbf{52 to 3}), cutting bandwidth \textbf{95\%} and recording steps in a \textbf{change log}.}
+        \resumeItem{Built a \textbf{Node.js} billing-API usage monitor, \textbf{Power BI} dashboard, and written \textbf{readiness plan} with decision criteria so station leadership could evaluate dropping its \textbf{\$20/month} paid plan.}
+        \resumeItem{Automated DJ track submissions with \textbf{Power Automate} and \textbf{Box} to replace manual file handling, while supporting non-technical DJs and staff on daily broadcast and catalog systems.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Orbital Mentorship}{Nov 2024 -- Jun 2026}
+      {DevOps Lead}{}
+      \resumeItemListStart
+        \resumeItem{Standardized developer onboarding with \textbf{Docker}, \textbf{Python}, and \textbf{Bash} scripts (cutting setup time \textbf{50\%}), and built an \textbf{API monitoring tool} reducing per-page requests from \textbf{20 to 1--2}.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Xtensible Solutions}{Apr 2024 -- Aug 2024}
+      {Solutions Engineer Intern}{}
+      \resumeItemListStart
+        \resumeItem{Wrote \textbf{Python} automation for \textbf{AWS} provisioning, snapshots, and \textbf{GitHub}, and added automated \textbf{REST API} testing (\textbf{Postman}), reporting defects to leadership before release.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+\section{Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{AI \& Automation:} Claude Code, Copilot Studio, Power Automate, Power Apps, Prompt Design, AI Agents \\
+     \textbf{Languages \& Web:} Python, JavaScript, TypeScript, SQL, Bash, React, Vite, Node.js, REST APIs, JSON \\
+     \textbf{Cloud \& Tools:} Git, GitHub, Postman, Docker, AWS, Azure, SharePoint, Power BI, Cloudflare, Vercel, Salesforce \\
+     \textbf{Practices:} Technical Documentation, Code Review, Test Planning, Change Logs, Agile, Jira $|$ English, Spanish
+    }}
+ \end{itemize}
+
+\end{document}

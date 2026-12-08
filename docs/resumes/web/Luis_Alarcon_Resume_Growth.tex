@@ -1,0 +1,131 @@
+%-------------------------
+% Resume in Latex - Luis Alarcon (Growth Engineering Focus)
+%-------------------------
+\documentclass[letterpaper,11pt]{article}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+\pdfgentounicode=1
+\newcommand{\resumeItem}[1]{\item\small{{#1 \vspace{-2pt}}}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Luis Alarcon} \\ \vspace{1pt}
+    \small 936-828-9969 $|$ \href{mailto:alarconMandujanoLuis@gmail.com}{\underline{alarconMandujanoLuis@gmail.com}} $|$
+    \href{https://www.linkedin.com/in/luis-alberto-alarcon-mandujano-68316b359}{\underline{linkedin}} $|$
+    \href{https://luis-alarcon.vercel.app/}{\underline{portfolio}}
+\end{center}
+
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Texas at Dallas}{Dallas, TX}
+      {Bachelor of Science in Software Engineering}{Expected Dec 2027}
+  \resumeSubHeadingListEnd
+
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {BigForest LLC}{Oct 2026 -- Nov 2026}
+      {Web Developer}{Houston, TX}
+      \resumeItemListStart
+        \resumeItem{Worked directly with the owner to rebuild a contractor's drag-and-drop site as a custom \textbf{React}, \textbf{React Router}, and \textbf{Vite} app, developed with \textbf{Claude Code}, going from scaffold to launch of a \textbf{prerendered, bilingual (English/Spanish)} site in one month.}
+        \resumeItem{Redesigned the site's UI/UX around two business lines, Home Improvement and Building, with a responsive mobile layout, cutting a \textbf{3-click} services path down to one tabbed page that leads visitors to the contact form.}
+        \resumeItem{Built a lead-capture form with shared schema validation, \textbf{honeypot spam filtering}, and unit tests that sends every inquiry to the owner's inbox with no backend to maintain.}
+        \resumeItem{Drove organic acquisition through keyword research, a unique title and meta description per page, localized URLs with \textbf{hreflang}, and an XML sitemap, opening search to Houston's Spanish-speaking market.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Indigo Magazine}{Dec 2023 -- Present}
+      {Web Development Lead \& Creative Director}{}
+      \resumeItemListStart
+        \resumeItem{Lead development of the magazine's \textbf{React}, \textbf{Vite}, and \textbf{Tailwind} site with \textbf{10+ contributors}, running a branch and pull-request workflow on GitHub.}
+        \resumeItem{Redesigned the \textbf{homepage and issue pages} with a clearer visual hierarchy, rebuilt as reusable data-driven templates; the relaunch with a new issue drew \textbf{400+ new readers in its first month}.}
+        \resumeItem{Added \textbf{Google Analytics 4} page-view and custom \textbf{event tracking} on promo and quiz calls-to-action, tracking \textbf{1,600+ new readers} in 2026, more than half of them on mobile.}
+        \resumeItem{Moved the magazine's media onto an automated \textbf{Box}-to-\textbf{Cloudflare CDN} pipeline, speeding up page loads and keeping the codebase lean.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Orbital Mentorship}{Nov 2024 -- Jun 2026}
+      {DevOps Lead}{}
+      \resumeItemListStart
+        \resumeItem{Partnered with the founder to build the platform's new \textbf{onboarding flow and homepage} end to end, aligning the experience with the business's goals for user sign-up.}
+        \resumeItem{Designed \textbf{two separate onboarding paths} for mentors and mentees, so each role's sign-up asks only what that user needs.}
+        \resumeItem{Built a monitoring tool to find slow pages and network bottlenecks, reducing per-page network requests from \textbf{20 to 1--2}.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Radio UTD}{Aug 2026 -- Present}
+      {Systems Administrator}{}
+      \resumeItemListStart
+        \resumeItem{Brought the station's website back online after traffic hit \textbf{280\%} of its hosting limit, adding \textbf{CDN caching} that cut projected bandwidth by \textbf{95\%}.}
+        \resumeItem{Redesigned the UI of the station's \textbf{tuner app}, the listener-facing interface for its live radio shows.}
+        \resumeItem{Analyzed site usage against hosting limits in a usage report that made the case to drop a \textbf{\$20/month} paid plan.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Fujitsu $|$ 1Finity}{Jun 2026 -- Aug 2026}
+      {AI Workflow Automation Intern}{}
+      \resumeItemListStart
+        \resumeItem{Worked with \textbf{sales and marketing} teams to replace a manual weekly report, cutting compilation from \textbf{3 hours to seconds}.}
+        \resumeItem{Built a \textbf{Power App} where teams submit, edit, and approve updates, iterating on the flow from each team's feedback.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+\section{Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Web:} JavaScript, React, React Router, Vite, Tailwind CSS, HTML, CSS, Node.js \\
+     \textbf{Growth \& Analytics:} Google Analytics 4, Event Tracking, SEO, Landing Pages, Lead Capture Forms \\
+     \textbf{Tools:} Git, GitHub, GitHub Actions, Claude Code, Cloudflare, Vercel, Power Automate \\
+     \textbf{Languages:} English, Spanish
+    }}
+ \end{itemize}
+
+\end{document}
