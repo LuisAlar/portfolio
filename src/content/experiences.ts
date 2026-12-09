@@ -7,6 +7,9 @@ import xtensibleLogo from "../assets/Xtensible_logo.png";
 import indigoLogo from "../assets/indigologoblack.png";
 import luzifer808 from "../assets/luzifer-808.svg";
 import bigForestLogo from "../assets/bigforest-logo.svg";
+import bigForestHome from "../assets/bigforest-home.webp";
+import bigForestServices from "../assets/bigforest-services.webp";
+import bigForestBuilding from "../assets/bigforest-building.webp";
 
 // Migrated from the yourOwn Postgres DB (session a2b428b1…), one variant per experience.
 // Alternate variants not used: Indigo "Product Focus", Orbital "Leadership Focus" — see docs/CONTEXT.md.
@@ -27,6 +30,10 @@ export const experiences: Experience[] = [
     demo: { label: "Visit the live site", url: "https://bigforestllc.com" },
     summaryLong:
       "Big Forest LLC is a residential builder and general contractor serving Tomball, The Woodlands, and Greater Houston. Their previous site was locked inside an IONOS drag-and-drop builder with generic copy, English-only pages, and limited search visibility. Working directly with the owner, I rebuilt it as a statically prerendered English/Spanish React app and migrated hosting to IONOS Deploy Now with GitHub Actions without disrupting their domain or business email.",
+    heroImage: {
+      src: bigForestHome,
+      alt: "Big Forest LLC homepage featuring the green tree crest logo over a wooded hero backdrop, top navigation for General Contracting and Building, and an EN/ES language toggle.",
+    },
     impactBullets: [
       "Prerendered 16 bilingual (English/Spanish) pages into static HTML with localized URLs, hreflang tags, sitemap.xml, and per-page metadata.",
       "Cut services navigation from three clicks deep to a single tabbed page backed by a data-driven catalog and three custom-home showcases.",
@@ -45,6 +52,18 @@ export const experiences: Experience[] = [
         paragraphs: [
           "I rebuilt the site with React 19, React Router 7, and Vite, configured to prerender all 16 English and Spanish pages into static HTML at build time—English at the root and Spanish under /es with translated URL slugs and hreflang links. Search engines get full page content without running JavaScript, and pages load like static files.",
           "Instead of wiring up separate pages by hand, I built a single bilingual services catalog. Adding one record generates its homepage card, its tab on the services page, its localized detail routes, and its option in the estimate form. For the Building division, I built property showcases with image galleries for three custom estates in Tomball where dropping photos into a folder adds them automatically on the next build. Through iterative design reviews with the owner, we also cut the services path from three clicks deep down to one tabbed page leading straight to the contact form.",
+        ],
+        images: [
+          {
+            src: bigForestServices,
+            alt: "Big Forest LLC General Contracting tabbed services page showing Kitchen, Bathroom, and Roofing tabs with dual photography and estimate call-to-action.",
+            caption: "General Contracting hub: switching Kitchen, Bathroom, and Roofing on one tabbed page.",
+          },
+          {
+            src: bigForestBuilding,
+            alt: "Big Forest LLC Building page showcasing Butler Hill Estate in Tomball, TX with a thumbnail photo strip and property specifications.",
+            caption: "Building showcase: property cards with folder-driven photo galleries and HAR listing links.",
+          },
         ],
       },
       {

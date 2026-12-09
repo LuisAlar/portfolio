@@ -29,7 +29,11 @@ export interface Experience {
   subtitle?: string;
   heroImage?: { src: string; alt: string };
   /** Narrative sections; when set, the detail page shows the story layout with tools up top */
-  story?: { heading?: string; paragraphs: string[] }[];
+  story?: {
+    heading?: string;
+    paragraphs: string[];
+    images?: { src: string; alt: string; caption?: string }[];
+  }[];
   /** Click-to-expand sections shown after the story */
   expandables?: {
     heading: string;

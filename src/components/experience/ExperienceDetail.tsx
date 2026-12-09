@@ -63,6 +63,22 @@ export const ExperienceDetail = ({ experience: exp }: { experience: Experience }
             {p}
           </p>
         ))}
+        {section.images && section.images.length > 0 && (
+          <div className="pt-2 space-y-6">
+            {section.images.map((img) => (
+              <figure key={img.src}>
+                <img
+                  src={img.src}
+                  alt={img.alt}
+                  loading="lazy"
+                  decoding="async"
+                  className="w-full rounded-lg border border-sage-light/50"
+                />
+                {img.caption && <figcaption className="text-sm text-sage/70 mt-2">{img.caption}</figcaption>}
+              </figure>
+            ))}
+          </div>
+        )}
       </section>
     ))}
 
